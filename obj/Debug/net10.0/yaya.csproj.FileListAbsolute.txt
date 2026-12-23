@@ -1,0 +1,16 @@
+C:\Users\DELL\source\repos\yaya\yaya\bin\Debug\net10.0\yaya.exe
+C:\Users\DELL\source\repos\yaya\yaya\bin\Debug\net10.0\yaya.deps.json
+C:\Users\DELL\source\repos\yaya\yaya\bin\Debug\net10.0\yaya.runtimeconfig.json
+C:\Users\DELL\source\repos\yaya\yaya\bin\Debug\net10.0\yaya.runtimeconfig.dev.json
+C:\Users\DELL\source\repos\yaya\yaya\bin\Debug\net10.0\yaya.dll
+C:\Users\DELL\source\repos\yaya\yaya\bin\Debug\net10.0\yaya.pdb
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.AssemblyInfo.cs
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.dll
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\refint\yaya.dll
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.pdb
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.genruntimeconfig.cache
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\ref\yaya.dll
+C:\Users\DELL\source\repos\yaya\yaya\obj\Debug\net10.0\yaya.csproj.Up2Date
